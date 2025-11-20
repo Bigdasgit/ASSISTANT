@@ -47,7 +47,7 @@ args = parse_args()
 
 
 ''' ------------------------ Run Grad-Align -----------------------------  '''
-
+#main
 if __name__ == "__main__":
     start_time = time.time()
     G1, G2, alignment_dict, alignment_dict_reversed, idx1_dict, idx2_dict = na_dataloader(args)
