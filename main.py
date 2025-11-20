@@ -14,6 +14,7 @@ import torch
 from data import *
 import time 
 
+#setting seed
 def set_seeds(n):
     seed = int(n)
     random.seed(seed)
