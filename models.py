@@ -266,7 +266,7 @@ class ASSISTANT:
         top1_eval = compute_precision_k(top_1, gt_dict, idx1_dict, idx2_dict)
  
         return top1_eval
-    
+    #top_k_mid
     def top_k_mid(self, S, k):
         """
         S: scores, numpy array of shape (M, N) where M is the number of source nodes,
