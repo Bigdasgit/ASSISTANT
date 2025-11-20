@@ -23,6 +23,7 @@ def set_seeds(n):
 seed = 22
 set_seeds(seed)
 
+#parse args
 def parse_args():
     '''
     Parses the arguments.
